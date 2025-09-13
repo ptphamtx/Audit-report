@@ -1,5 +1,4 @@
-# Audit-report
-# Audit Plan for Pam’s Barber Shop
+## Audit Report for Pam’s Barber Shop
 
 ## Items and Observations
 
